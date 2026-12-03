@@ -10,7 +10,7 @@ VOIX — C'est un chapeau.
 L'AVIATEUR — J'ai donc dû choisir un autre métier et j'ai appris à piloter des avions. J'ai volé un peu partout dans le monde. Et la géographie, c'est exact, m'a beaucoup servi. J'ai ainsi vécu seul, sans personne avec qui parler véritablement, jusqu’à cette panne, il y a six ans...(une panne dans le désert du Sahara, il y a six ans. Transformer au présent) Quelque chose s'était cassé dans mon moteur. Et comme je n’avais avec moi ni mécanicien ni passagers, je me préparai à essayer de reussir, tout seul, une réparation difficile. C'était pour moi une question de vie ou de mort. J'avais à peine de l'eau à boire pour huit jours...
 # SCÈNE II — Premier matin
 L'AVIATEUR — Le premier soir je me suis donc endormi sur le sable à milles milles de toute terre habitée. (Il s'allonge sur lee sable)
-LE PETIT PRINCE — S'il vous plaît, dessine-moi un mouton!
+LE PETIT PRINCE — S'il vous plaît, dessine-moi un mouton! (Gentil)
 L'AVIATEUR — (Il saute sur ses pieds comme s’il avait été frappé par la foudre. Il se frotte les yeux plusieurs fois en regardant attentivement autour de lui. Il voit une petite personne extraordinaire qui l’examine avec beaucoup de sérieux.) Vous imaginez ma surprise au lever du jour, quand cette drôle de petite voix m'a réveillé. Hein!
 LE PETIT PRINCE — (Il est très sûr de lui. Il ne semble pas perdu au milieu des sables, ni mortifié par la fatigue, ni la faim, ni la soif, ni la peur. Rien à son sujet ne doit donner l'impression d’un enfant perdu dans le désert, à des milliers de kilomètres de toute habitation humaine.) Dessine-moi un mouton..
 L'AVIATEUR — Je me trouvais à mille milles de toute région habitée. Or mon petit bonhomme ne me semblait ni égaré, ni mort de fatigue, ni mort de faim, ni mort de soif, ni mort de peur. Mais qu’est ce que tu fais là?
@@ -74,8 +74,8 @@ LE PETIT PRINCE — (sagement) Les baobabs avant de grandir, ça commence par ê
 L'AVIATEUR — C’est exact! Mais pourquoi veux-tu que tes moutons mangent les petits baobabs?
 LE PETIT PRINCE — Ben! Voyons! Les graines de baobab sont terribles. Le sol de ma planète en est infesté. Un baobab, si l’on s’y prend trop tard, on ne peut plus jamais s’en débarrasser, il encombre toute la planète. Il la perfore de ses racines. Et si la planète est trop petite, et si les baobabs sont trop nombreux, ils la font éclater!
 L'AVIATEUR — (hoche la tête)
-LE PETIT PRINCE — C’est une question de discipline. Quand on a terminé sa toilette du matin, il faut faire soigneusement la toilette de la planète. C’est un travail très ennuyeux, mais très facile.
-L'AVIATEUR — Les enfants! (Faites attention) Prenez garde aux baobabs!
+LE PETIT PRINCE — C’est une question de discipline. Quand on a terminé sa toilette du matin, il faut faire soigneusement la toilette de la planète. C’est un travail très ennuyeux, mais très facile. Tu devrais le dire aux enfants de ta planète.
+L'AVIATEUR — Les enfants! (Faites attention) Prenez garde aux baobabs! Prenez soin de la planète.
 # SCÈNE VI — Les couchers de soleil
 LE PETIT PRINCE — J'aime bien les couchers de soleil. Allons voir un coucher de soleil?
 L'AVIATEUR — Mais il faut attendre.
@@ -321,7 +321,7 @@ LE PETIT PRINCE — Celui-là… Celui-là serait méprisé par tous les autres,
 L’ALLUMEUR DE RÉVERBÈRES — (A conserver ou non?) Bonsoir (le rallume)
 LE PETIT PRINCE — (Soupir de regret) Celui-la est le seul dont j’eusse pu faire mon ami. Mais sa planète est vraiment trop petite. Il n'y a pas de place pour deux.
 L'AVIATEUR — Ce que le petit prince n'osait pas s’avouer, c’est qu’il regrettait cette planète bénie, à cause, surtout, des mille quatre cent quarante couchers de soleil par vingt-quatre heures.
-L’ALLUMEUR DE RÉVERBÈRES — Bonjour (et l’éteint définitivement) (Pendant que l’ aviateur parle, l' allumeur de réverbère continue son travail. Le petit prince le regarde avec admiration. Sur la dernière réplique de l’ aviateur, le réverbère sera éteint et ainsi la scène).
+L’ALLUMEUR DE RÉVERBÈRES — (Bonjour et l’éteint définitivement) (Pendant que l’ aviateur parle, l' allumeur de réverbère continue son travail. Le petit prince le regarde avec admiration. Sur la dernière réplique de l’ aviateur, le réverbère sera éteint et ainsi la scène).
 # SCÈNE XV
 L'AVIATEUR — La sixième planète était une planète dix fois plus vaste. Elle était habitée par un vieux monsieur qui écrivait d'énormes livres.
 GÉOGRAPHE — Tiens! Voilà un explorateur!
@@ -364,9 +364,9 @@ GÉOGRAPHE — Bien sûr!
 LE PETIT PRINCE — (à part. Avec angoisse) Ma fleur est éphémère et elle n’a que quatre épines pour se défendre contre le monde! Et je l’ai laissée toute seule chez moi! (Pause. Puis au géographe) Que me conseillez-vous d’aller visiter?
 GÉOGRAPHE — La planète Terre. Elle a une bonne réputation (Obscurité.…..Sur l’écran de la Planète Terre en orbite qui se rapproche, puis la planète aujourd’hui, les villes, des hommes, et beaucoup de chaos)
 # SCÈNE XVI
-L'AVIATEUR — La septième planète fut donc la Terre. La Terre n’est pas une planète quelconque. On y compte cent-onze rois, sept milles géographes neuf cent mille businessmen, sept million et demi d’ivrognes et trois cent onze millions de vaniteux. C'est-à-dire environ deux milliards de grandes personnes! Les hommes occupent très peu de place sur la Terre. Ils logeraient aisément sur une place publique de vingt milles de long sur vingt milles de large. On pourrait entasser l'humanité sur le moindre petit îlot du Pacifique. Les grandes personnes, bien sûr, ne vous croiront pas. Elles s'imaginent tenir beaucoup de place. Elles se voient importantes comme des baobabs.
+L'AVIATEUR — (La septième planète fut donc la Terre. La Terre n’est pas une planète quelconque. On y compte cent-onze rois, sept milles géographes neuf cent mille businessmen, sept million et demi d’ivrognes et trois cent onze millions de vaniteux. C'est-à-dire environ deux sept milliards de grandes personnes! Les hommes occupent très peu de place sur la Terre. Ils logeraient aisément sur une place publique de vingt milles de long sur vingt milles de large. On pourrait entasser l'humanité sur le moindre petit îlot du Pacifique. Les grandes personnes, bien sûr, ne vous croiront pas. Elles s'imaginent tenir beaucoup de place. Elles se voient importantes comme des baobabs.)
 # SCÈNE XVII
-L'AVIATEUR — Le Petit Prince une fois sur Terre, fut donc bien surpris de ne voir personne. Il avait déjà peur de s'être trompé de planète, quand (...un anneau couleur de lune remua dans le sable).
+L'AVIATEUR — La septième planète fut donc la Terre. La Terre n’est pas une planète quelconque. On y compte environ sept milliards de grandes personnes!Le Petit Prince une fois sur Terre, fut donc bien surpris de ne voir personne. Il avait déjà peur de s'être trompé de planète, quand (...un anneau couleur de lune remua dans le sable).
 LE PETIT PRINCE — Bonne nuit
 SERPENT — Bonne nuit
 LE PETIT PRINCE — Sur quelle planète suis-je tombé?
@@ -408,9 +408,9 @@ L'AVIATEUR — Sa fleur lui avait raconté qu'elle était seule de son espèce d
 LE PETIT PRINCE — Elle serait bien vexée, se dit-il, si elle voyait ça...elle tousserait énormément et ferait semblant de mourir pour échapper au ridicule. Et je serais bien obligé de faire semblant de la soigner, car, sinon, pour m'humilier moi aussi, elle se laisserait vraiment mourir..." (Pause) Je me croyais riche d'une fleur unique, et je ne possède qu'une rose ordinaire. Ça et mes trois volcans qui m'arrivent au genou, et dont l'un, peut-être, est éteint pour toujours, ça ne fait pas de moi un bien grand prince..." (Et, couché dans l'herbe, il pleura.)
 # SCÈNE XX
 RENARD — Bonjour
-LE PETIT PRINCE — (Il ne voit personne) Bonjour. Mais où es-tu?
+LE PETIT PRINCE — (Il ne voit personne) Bonjour
 RENARD — Je suis là... sous le pommier
-LE PETIT PRINCE — Qui es-tu?
+LE PETIT PRINCE — Qui es-tu? Tu es bien joli.
 RENARD — Je suis un renard
 LE PETIT PRINCE — Tu es très joli. Tu veux jouer avec moi? Je suis tellement triste
 RENARD — Mais je ne peux pas jouer avec toi, je ne suis pas apprivoisé
@@ -438,18 +438,18 @@ LE PETIT PRINCE — Que faut-il faire?
 RENARD — Il faut être patient. Au début, tu t’assiéras un peu loin de moi, comme ça, dans l'herbe. Je te regarderai du coin de l'œil et tu ne diras rien. Le langage est source de malentendus, Mais chaque jour tu pourras t’asseoir un peu plus près.
 RENARD — Tu reviendras toujours à la même heure. Un peu plus tôt, je commencerai déjà à être heureux. Mais si tu viens n’importe quand, je ne saurai jamais à quelle heure me préparer le cœur. Il faut des rites.
 LE PETIT PRINCE — Qu'est-ce qu’un rite?
-RENARD — C'est aussi une chose oubliée depuis longtemps. C'est ce qu’il fait un jour différent des autres jours, une heure des autres heures. (Pendant qu'il parle, l’action continue lentement sur la musique. Ils jouent. Nuit. Jour)
-L'AVIATEUR — Ainsi le petit prince apprivoisa le renard. Et quand l’heure du départ fut proche..
+RENARD — C'est aussi une chose oubliée depuis longtemps. C'est ce qu’il fait un jour différent des autres jours, une heure des autres heures.
+L'AVIATEUR — (Attendre la scène d'apprivoisement) Ainsi le petit prince apprivoisa le renard. Et quand l’heure du départ fut proche..
 RENARD — Ah... Je vais pleurer.
 LE PETIT PRINCE — C’est ta faute, je ne te souhaitais point de mal, mais tu as voulu que je t’apprivoise.
 RENARD — Bien sûr!
 LE PETIT PRINCE — Mais, tu vas pleurer!
 RENARD — Oui! Bien sûr
 LE PETIT PRINCE — Alors tu n’y gagnes rien!
-RENARD — J'y gagne la couleur du blé. Retourne-voir ta rose. Tu comprendras que la tienne es unique au monde. Tu reviendras me dire adieu et je te ferai cadeau d’un secret. (Le Petit Prince revient vers les roses qui avancent par derrière)
-LE PETIT PRINCE — (avec sarcasme) Vous n'êtes pas du tout semblable à ma rose, vous n’êtes rien encore. Personne ne vous a apprivoisées, et vous n’avez apprivoisé personne. Vous êtes comme était mon renard. Ce n’était qu’un renard semblable à cent mille autres. Mais j'en ai fait mon ami et il est maintenant unique au monde (réaction de malaise des roses) Vous êtes belles, mais vous êtes vides. On ne peut pas mourir pour vous. Bien sûr, ma rose à moi, un passant ordinaire croirait qu'elle vous ressemble. Mais à elle seule elle est plus importante que vous toutes, puisque c'est elle que j'ai arrosée. Puisque c'est elle que j'ai mise sous globe. Puisque c'est elle que j'ai abritée par le paravent. Puisque c'est elle dont j'ai tué les chenilles (sauf les deux ou trois pour les papillons). Puisque c'est elle que j'ai écoutée se plaindre, ou se vanter, ou même quelquefois se taire. Puisque c'est ma rose.
+RENARD — J'y gagne la couleur du blé. Retourne-voir ta rose. Tu comprendras que la tienne es unique au monde. (Tu reviendras me dire adieu et ) Je vais te faire cadeau d’un secret. (Le Petit Prince revient vers les roses qui avancent par derrière)
+LE PETIT PRINCE — (avec sarcasme) (Vous n'êtes pas du tout semblable à ma rose, vous n’êtes rien encore. Personne ne vous a apprivoisées, et vous n’avez apprivoisé personne. Vous êtes comme était mon renard. Ce n’était qu’un renard semblable à cent mille autres. Mais j'en ai fait mon ami et il est maintenant unique au monde) (réaction de malaise des roses) (Vous êtes belles, mais vous êtes vides. On ne peut pas mourir pour vous. Bien sûr, ma rose à moi, un passant ordinaire croirait qu'elle vous ressemble. Mais à elle seule elle est plus importante que vous toutes, puisque c'est elle que j'ai arrosée. Puisque c'est elle que j'ai mise sous globe. Puisque c'est elle que j'ai abritée par le paravent. Puisque c'est elle dont j'ai tué les chenilles) (sauf les deux ou trois pour les papillons). (Puisque c'est elle que j'ai écoutée se plaindre, ou se vanter, ou même quelquefois se taire. Puisque c'est ma rose.)
 LE PETIT PRINCE — Adieu
-RENARD — Adieu. Voilà mon secret. C’est très simple: on ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux.
+RENARD — (Adieu. Voilà mon secret.) C’est très simple: on ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux.
 LE PETIT PRINCE — (répète comme pour le rappeler) L'essentiel est invisible pour les yeux.
 RENARD — C’est le temps que tu as perdu pour ta rose qui fait ta rose si importante.
 LE PETIT PRINCE — (répète comme pour le rappeler) C'est le temps que j'ai perdu pour ma rose...
@@ -519,7 +519,7 @@ LE PETIT PRINCE — Pourquoi?
 L'AVIATEUR — Parce qu’on va mourir de soif (Ils se regardent)
 LE PETIT PRINCE — (cut) C'est bien d'avoir eu un ami, même si l'on va mourir. Moi, je suis bien content d'avoir eu un ami renard...
 LE PETIT PRINCE — (comme par intuition) J'ai soif aussi. cherchons un puits...
-L'AVIATEUR — Il est absurde de chercher un puit, au hasard, dans l'immensite du desert. Tu as donc soif, toi aussi?
+L'AVIATEUR — Il est absurde de chercher un puit, au hasard, dans l'immensité du desert. Tu as donc soif, toi aussi?
 LE PETIT PRINCE — L’eau peut aussi être bonne pour le cœur. (SILENCE). (Petit Prince fatigué, Il s’assied. L’aviateur s’assied près de lui.)
 LE PETIT PRINCE — Les étoiles sont belles à cause d’une fleur qu’on ne voit pas.
 L'AVIATEUR — Oui, bien sûr (La lune illumine le désert qui crée une étrange lueur)
@@ -540,10 +540,9 @@ L'AVIATEUR — Quelle promesse?
 LE PETIT PRINCE — Tu sais... une muselière pour mon mouton... je suis responsable de cette fleur!
 L'AVIATEUR — (Il prend de sa poche le cahier et dessine la muselière, avec mélancolie) Tu as des projets que j'ignore.
 LE PETIT PRINCE — Tu sais, demain sera l'anniversaire de ma chute sur Terre...(pause) J'étais tombé tout près d'ici (il baisse la tête comme par honte)
-L'AVIATEUR — (sans comprendre avec regret puis...) Alors ce n'est pas par hasard que. le matin ou je t'ai connu, il y a huit jour, tu te promenais comme cela tout seul a milles de toutes les regions habitees! Tu retournais vers le point de ta chute? (en hesitant) A cause, peut-etre de l'anniversaire?...
-LE PETIT PRINCE — (en l’interrompant) Tu dois maintenant travailler. Tu dois repartir vers ta machine. Je t'attends ici, reviens demain soir. 
-L'AVIATEUR — Mais je n'etais pas rassure. Je me souvenais du renard. On risque de pleurer un peu si l'on s'est laisse apprivoiser...
-(OBSCURITÉ)
+L'AVIATEUR — (sans comprendre avec regret puis...) Alors ce n'est pas par hasard que. le matin ou je t'ai connu, il y a huit jour, tu te promenais comme cela tout seul a milles de toutes les régions habitées! Tu retournais vers le point de ta chute? (en hesitant) A cause, peut-être de l'anniversaire?...
+LE PETIT PRINCE — (en l’interrompant) Tu dois maintenant travailler. Tu dois repartir vers ta machine. Je t'attends ici, reviens demain soir.
+L'AVIATEUR — Mais je n'etais pas rassuré. Je me souvenais du renard. On risque de pleurer un peu si l'on s'est laissé apprivoiser... (OBSCURITÉ)
 # SCÈNE XXV
 (Effet jour. À côté du puits, un vieux mur de pierre en ruine, le Petit Prince assis jambes pendantes au-dessus du mur parle à l'ombre du serpent.)
 LE PETIT PRINCE — Tu ne t'en souviens donc pas?... Ce n'est pas tout à fait ici. (comme pour réponse) Si Si! C’est bien le jour, mais ce n’est pas ici l’endroit. (L'aviateur s'approche du puits.)
@@ -551,7 +550,7 @@ LE PETIT PRINCE — (comme ci-dessus) Bien sûr. Tu viendras où commence ma tra
 LE PETIT PRINCE — Tu as du bon venin? Je ne voudrais pas souffrir longtemps. Maintenant va t’en. Je veux redescendre. (L'aviateur très prudent essaie de capter le dialogue. Il s'approche, l'ombre disparaît. Le Petit Prince tombe évanoui dans les bras de l’Aviateur. Il est pâle comme la neige, en sueur, il a peur. L’aviateur défait son écharpe et avec celle-ci mouille ses tempes, le fait boire)
 L'AVIATEUR — (très attentionné) Quelle est cette histoire-la? Tu parles maintenant avec les serpents! (Le Petit Prince se reprend et regarde sévèrement l’Aviateur puis lui serre les bras autour du cou. Il est très fatigué. Son cœur bat comme celui d’un oiseau touché par une carabine.)
 LE PETIT PRINCE — Je suis content que tu aies trouvé ce qui manquait à ta machine, tu vas pouvoir rentrer chez toi
-L'AVIATEUR — (au public) Je venais justement lui annoncer que, contre toute Esperance, j'avais reussi mon travail!
+L'AVIATEUR — Comment le sais-tu?(au public) Je venais justement t'annoncer que, contre toute esperance, j'avais reussi mon travail!
 LE PETIT PRINCE — Moi aussi, aujourd’hui, je rentre chez moi (avec mélancolie) C’est bien plus loin. c’est bien plus difficile (L’Aviateur continue de le serrer dans ses bras)
 LE PETIT PRINCE — (avec le regard sérieux, perdu loin) J'ai un mouton. Et jai la cassette pour le mouton. Et j'ai la muselière (il sourit avec mélancolie) (pause)
 L'AVIATEUR — Petit bonhomme, tu as eu peur...
@@ -579,7 +578,5 @@ LE PETIT PRINCE — (prend la main de l'aviateur) Tu comprends? C'est trop loin.
 LE PETIT PRINCE — Tu sais.. Ma fleur... j'en suis responsable! Et elle est tellement faible! Elle est tellement naïve. Elle a quatre épines de rien du tout pour la protéger contre le monde... (L’Aviateur, pendant tout le monologue au-dessus du Petit Prince, l’aura écouté avec un silence et une attention stupéfaite et bouleversante)
 LE PETIT PRINCE — Voilà... c’est tout... (Il hésite.. puis il se lève. Il fait un pas. L’Aviateur reste comme immobile. On verra l'ombre du serpent. Il reste immobile un instant puis le Petit Prince tombe doucement sur les bras des figures qui l’emporteront comme les oiseaux lors de son arrivée) (L'Aviateur qui a vu la scène immobile retournera à son avion et prend la parole)
 # SCÈNE XXVI
-L'AVIATEUR — Et maintenant, bien sûr, ça fait six ans déjà...Je n'ai jamais encore raconté cette histoire. Les camarades qui m'ont revu ont été bien contents de me revoir vivant. J'étais triste mais je leur disais: C'est la fatigue... Maintenant je me suis un peu consolé. C'est à dire... pas tout à fait. Mais je sais bien qu'il est revenu à sa planète, car, au lever du jour, je n'ai pas retrouvé son corps. Ce n'était pas un corps tellement lourd...(Et j'aime la nuit écouter les étoiles. C'est comme cinq cent millions de grelots...) Mais voilà qu'il se passe quelque chose d'extraordinaire. La muselière que j'ai dessinée pour le petit prince, j'ai oublié d'y ajouter la courroie de cuir! Il n'aura jamais pu l'attacher au mouton. Alors je me demande: "Que s'est-il passé sur sa planète? Peut-être bien que le mouton à mangé la fleur..." Tantôt je me dis: "Sûrement non! Le petit prince enferme sa fleur toutes les nuits sous son globe de verre, et il surveille bien son mouton..." Alors je suis heureux. Et toutes les étoiles rient doucement. Tantôt je me dis: "On est distrait une fois ou l'autre, et ça suffit! Il a oublié, un soir, le globe de verre, ou bien le mouton est sorti sans bruit pendant la nuit..."  C'est là un bien grand mystère. Pour vous qui aimez aussi le petit prince, comme pour moi, rien de l'univers n'est semblable si quelque part, on ne sait où, un mouton que nous ne connaissons pas a, oui ou non, mangé une rose... Regardez le ciel. Demandez-vous: le mouton oui ou non a-t-il mangé la fleur? Et vous verrez comme tout change... Et aucune grande personne ne comprendra jamais que ça a tellement d'importance!
-L'AVIATEUR — (Sur l’écran apparaît le dessin - OPTIONEL) Ça c'est, pour moi, le plus beau et le plus triste paysage du monde. C'est le même paysage que celui de la page précédente, mais je l'ai dessiné une fois encore pour bien vous le montrer. C'est ici que le petit prince a apparu sur terre, puis disparu. Regardez attentivement ce paysage afin d'être sûrs de le reconnaître, si vous voyagez un jour en Afrique, dans le désert. Et, s'il vous arrive de passer par là, je vous en supplie, ne vous pressez pas, attendez un peu juste sous l'étoile! Si alors un enfant vient à vous, s'il rit, s'il a des cheveux d'or, s'il ne répond pas quand on l'interroge, vous devinerez bien qui il est. Alors soyez gentils! Ne me laissez pas tellement triste: écrivez-moi vite qu'il est revenu... 
-
-(L’Aviateur se prépare pour le départ pendant le monologue du aviateur, il allume les lumières de son avion et décolle.) (OBSCURITE.)
+L'AVIATEUR — Et maintenant, bien sûr, ça fait six ans déjà... Je n'ai jamais encore raconté cette histoire. Les camarades qui m'ont revu ont été bien contents de me revoir vivant. J'étais triste mais je leur disais: C'est la fatigue... Maintenant je me suis un peu consolé. C'est à dire... pas tout à fait. Mais je sais bien qu'il est revenu à sa planète, car, au lever du jour, je n'ai pas retrouvé son corps. Ce n'était pas un corps tellement lourd...(Et j'aime la nuit écouter les étoiles. C'est comme cinq cent millions de grelots...) Mais voilà qu'il se passe quelque chose d'extraordinaire. La muselière que j'ai dessinée pour le petit prince, j'ai oublié d'y ajouter la courroie de cuir! Il n'aura jamais pu l'attacher au mouton. Alors je me demande: "Que s'est-il passé sur sa planète? Peut-être bien que le mouton à mangé la fleur..." Tantôt je me dis: "Sûrement non! Le petit prince enferme sa fleur toutes les nuits sous son globe de verre, et il surveille bien son mouton..." Alors je suis heureux. Et toutes les étoiles rient doucement. Tantôt je me dis: "On est distrait une fois ou l'autre, et ça suffit! Il a oublié, un soir, le globe de verre, ou bien le mouton est sorti sans bruit pendant la nuit..." C'est là un bien grand mystère. Pour vous qui aimez aussi le petit prince, comme pour moi, rien de l'univers n'est semblable si quelque part, on ne sait où, un mouton que nous ne connaissons pas a, oui ou non, mangé une rose... Regardez le ciel. Demandez-vous: le mouton oui ou non a-t-il mangé la fleur? Et vous verrez comme tout change... Et aucune grande personne ne comprendra jamais que ça a tellement d'importance!
+L'AVIATEUR — (Sur l’écran apparaît le dessin - OPTIONEL) Ça c'est, pour moi, le plus beau et le plus triste paysage du monde. C'est le même paysage que celui de la page précédente, mais je l'ai dessiné une fois encore pour bien vous le montrer. C'est ici que le petit prince a apparu sur terre, puis disparu. Regardez attentivement ce paysage afin d'être sûrs de le reconnaître, si vous voyagez un jour en Afrique, dans le désert. Et, s'il vous arrive de passer par là, je vous en supplie, ne vous pressez pas, attendez un peu juste sous l'étoile! Si alors un enfant vient à vous, s'il rit, s'il a des cheveux d'or, s'il ne répond pas quand on l'interroge, vous devinerez bien qui il est. Alors soyez gentils! Ne me laissez pas tellement triste: écrivez-moi vite qu'il est revenu... (L’Aviateur se prépare pour le départ pendant le monologue du aviateur, il allume les lumières de son avion et décolle.) (OBSCURITE.)
