@@ -2147,19 +2147,12 @@ function dblClickLine(i){
   if(i!==cur()){
     jumpTo(i);
     if(mine(i)&&!R[i].revealed){clearCountdown();revealLine(i,{peek:true});if(S.awaiting)bannerRevealed();}
-    if(!mine(i)){speakText(i,function(){if(S.playing)advTimer=setTimeout(next,cfg.gap*1000);},isTurboCue(i));}
-    else{active.st[i].reads++;persist();speakText(i,function(){if(S.playing&&S.awaiting)advTimer=setTimeout(next,cfg.gap*1000);},false);}
+    toast('↺ Réplique prête depuis le début (en pause).',null,1800);
     return;
   }
   stopSpeech();
-  if(!mine(i)){
-    speakText(i,function(){if(S.playing)advTimer=setTimeout(next,cfg.gap*1000);},isTurboCue(i));
-  }else{
-    if(!R[i].revealed){clearCountdown();revealLine(i,{peek:true});if(S.awaiting)bannerRevealed();}
-    active.st[i].reads++;persist();
-    speakText(i,function(){if(S.playing&&S.awaiting)advTimer=setTimeout(next,cfg.gap*1000);},false);
-  }
-  toast('↺ Lecture reprise depuis le début de la réplique.',null,1800);
+  if(mine(i)&&!R[i].revealed){clearCountdown();revealLine(i,{peek:true});if(S.awaiting)bannerRevealed();}
+  toast('↺ Réplique remise au début (en pause).',null,1800);
 }
 function acquired(){return active?active.lines.reduce(function(n,_,i){return n+(mine(i)&&active.st[i].lastVisit==='clean'?1:0);},0):0;}
 function updateBilan(){
